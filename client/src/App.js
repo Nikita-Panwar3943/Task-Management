@@ -96,6 +96,8 @@ function App() {
             return new Date(task.dueDate) >= today;
           });
           break;
+        default:
+          break;
       }
     }
 
