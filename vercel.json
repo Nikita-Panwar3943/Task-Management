@@ -24,7 +24,7 @@
     }
   ],
   "env": {
-    "MONGODB_URI": "@mongodb_uri",
+    "MONGODB_URI": "mongodb+srv://nikita2327cseai1016_db_user:rMaOb25t8PgA4GpY@taskk.bdigpva.mongodb.net/taskmanager?retryWrites=true&w=majority",
     "NODE_ENV": "production"
   }
 }
